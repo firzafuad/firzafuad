@@ -11,8 +11,6 @@
   <img align="right" height="150" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExem53MWdiMzB5czl4YmE3Y2ttNmhta29lMG1ib2s1MTAxYnMxaXVwciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pALw8LdftuqAw/giphy.gif"  />
 - 🌏 I'm from **Jombang, Indonesia**
 - 🎓 Currently a Computer Science student at **Sorbonne Université, Paris**
-- 🌱 Currently learning Machine Learning
-- 📚 Reading 《 **Quand La Machine Apprend** 》 by **Yann LeCun**
 - 🤓 Interested in AI and IoT
 - ⚡️ Fun fact: Into solo traveling and photography
 
@@ -33,12 +31,24 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=auto&style=for-the-badge) 
 
 ## <img src="./assets/stats.gif" width="50px"> Stats
-<p align="left">
-  <a href="https://github.com/firzafuad">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=firzafuad&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=firzafuad&layout=compact&theme=algolia"/>
-  </a>
-</p>
+<a href="https://github-stats-extended.vercel.app/api?username=firzafuad">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api?username=firzafuad&show_icons=true&hide_border=true&border_radius=24&theme=one_dark_pro"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=firzafuad&theme=light_github" />
+  </picture>
+</a>
+<a href="https://github-stats-extended.vercel.app/api/top-langs?username=firzafuad&langs_count=7&card_width=320">
+  <picture>
+    <source
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=firzafuad&layout=compact&hide_border=true&border_radius=24&card_width=320&theme=one_dark_pro"
+      media="(prefers-color-scheme: dark)"
+    />
+    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=firzafuad&hide_border=true&border_radius=24&theme=light_github" />
+  </picture>
+</a>
 
 <br clear="both">
 <img src="https://raw.githubusercontent.com/firzafuad/firzafuad/output/snake.svg" alt="Snake animation" />
