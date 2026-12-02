@@ -40,10 +40,10 @@
     <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=firzafuad&theme=light_github" />
   </picture>
 </a>
-<a href="https://github-stats-extended.vercel.app/api/top-langs?username=firzafuad&langs_count=7&card_width=320">
+<a href="https://github-stats-extended.vercel.app/api/top-langs?username=firzafuad&langs_count=7&card_width=280">
   <picture>
     <source
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=firzafuad&layout=compact&hide_border=true&border_radius=24&card_width=320&theme=one_dark_pro"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=firzafuad&layout=compact&hide_border=true&border_radius=24&card_width=280&theme=one_dark_pro"
       media="(prefers-color-scheme: dark)"
     />
     <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs/?username=firzafuad&hide_border=true&border_radius=24&theme=light_github" />
